@@ -62,6 +62,7 @@
     "Per-shift-type filtering of a habit's history and score",
     "Sleep Mode: a Do Not Disturb mode for sleeping after shifts that still lets calls from work through, switching on by itself around the roster",
     "Sleep and phone tracking: sleep estimated from when the phone went down and came back up, and phone use, counted by shift-day and compared with the planned sleep for each shift type",
+    "Body clock: when you're likely to feel most tired on the shifts ahead, and light, sleep and bedtime advice for each run of shifts, worked out on the phone from the roster and sleep",
     "Auto-complete for habits done by default: unlogged days count as done, so only the misses need logging",
     "Reminders anchored to leaving for work, shift start, a break, shift end, getting home or bedtime, worked out from the roster",
     "Calendar sync: upcoming shifts, habit times and sleep windows added to a calendar on the phone, such as Google Calendar",
@@ -221,7 +222,7 @@
       "name": "Is Shifty Habits free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — there's no limit on the number of habits you can track, and backup and restore are free. Sleep and phone tracking is free too. An optional paid upgrade, Pro, adds extras like a longer history window, alternate scoring models, Sleep Mode and adding your shifts to Google Calendar. Until 1 January 2027 every Pro feature is free for everyone, and anyone who opens the app before then keeps Pro for good."
+        "text": "Yes — there's no limit on the number of habits you can track, and backup and restore are free. Sleep and phone tracking is free too. An optional paid upgrade, Pro, adds extras like a longer history window, alternate scoring models, Sleep Mode, Body clock and adding your shifts to Google Calendar. Until 1 January 2027 every Pro feature is free for everyone, and anyone who opens the app before then keeps Pro for good."
       }
     },
     {
@@ -238,6 +239,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, with sleep & phone tracking (free, Android 9 and later, off until you turn it on). It estimates when you slept from when your phone went down and came back up, counts each sleep towards the shift-day you wake into, and shows it against the sleep you planned for that shift type — so you can see, for example, how much less you sleep before nights. It also counts screen time and time on your phone inside your planned sleep. It's an estimate, so you can correct any night. It needs Android's Usage access, which only shows the app when your screen turns on and off and when you unlock; everything stays on your phone. Free shows the last 30 days; Pro keeps the full history, adds sleep by shift type, can lay your sleep or screen time over a habit's graph to show how that habit goes on the days you slept well, and can read sleep from a watch or sleep app through Health Connect."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Shifty Habits tell me when I'll be most tired on a shift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with Body clock (Pro). From your roster, your travel time and your sleep it works out roughly where your body clock is, hour by hour, and predicts when you're likely to feel most tired on the shifts and drives home ahead — and why: a long time awake, your body clock's low point, or a short sleep before. For each run of shifts it compares keeping your routine with moving your body clock earlier or later, and by how much, over the run and the days off after, and turns the best into times to get bright light, to keep it dim, and to go to bed. Tap a shift to see the best sleep before it. It learns from your sleep on days off, and if you type your town it adds sunrise and sunset to the advice; the town stays on your phone. It's an estimate, not a medical device, and everything is worked out on your phone."
       }
     },
     {
@@ -415,6 +424,11 @@
           <h3>Sleep after nights, still get the call</h3>
           <p>Sleep Mode quiets your phone with a Do Not Disturb mode of its own, while starred contacts and repeat callers still ring through, so you won't miss being called in. It sets your volumes for sleep and switches itself off when you said. Give a shift type a sleep window and it switches on by itself, after nights or before earlies, as the roster moves. Pro, Android 10 and later. <a href="guides/do-not-disturb-by-shift-schedule/">How it compares with other ways to schedule Do Not Disturb</a>.</p>
         </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-purple" aria-hidden="true">🕓</div>
+          <h3>Know when you'll be most tired</h3>
+          <p>Body clock works out roughly where your body clock is from your roster and your sleep, and shows when you're likely to feel most tired on the shifts and drives home ahead. For each run of shifts it weighs keeping your routine against moving earlier or later, and gives you times for bright light, dim light and bed. An estimate worked out on your phone, not a medical device. Pro.</p>
+        </div>
       </div>
 
       <div class="section-head section-head-sub" id="more">
@@ -490,7 +504,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Free to track every habit you want</h2>
-        <p>There's no limit on how many habits you can create, and backup and restore are free. The free tier is the real app, sleep and phone tracking included — Pro is extra: longer history, alternate scoring views, Sleep Mode and calendar sync. Until 1 January 2027 all of Pro is free for everyone, and if you open the app before then, you keep it for good.</p>
+        <p>There's no limit on how many habits you can create, and backup and restore are free. The free tier is the real app, sleep and phone tracking included — Pro is extra: longer history, alternate scoring views, Sleep Mode, Body clock and calendar sync. Until 1 January 2027 all of Pro is free for everyone, and if you open the app before then, you keep it for good.</p>
       </div>
     </div>
   </section>
@@ -599,7 +613,7 @@
 
         <div class="faq-item">
           <h3>Is Shifty Habits free?</h3>
-          <p>Yes — there's no limit on the number of habits you can track, and backup and restore are free. Sleep and phone tracking is free too. An optional paid upgrade, Pro, adds extras like a longer history window, alternate scoring models, Sleep Mode and adding your shifts to Google Calendar. Until 1 January 2027 every Pro feature is free for everyone, and anyone who opens the app before then keeps Pro for good.</p>
+          <p>Yes — there's no limit on the number of habits you can track, and backup and restore are free. Sleep and phone tracking is free too. An optional paid upgrade, Pro, adds extras like a longer history window, alternate scoring models, Sleep Mode, Body clock and adding your shifts to Google Calendar. Until 1 January 2027 every Pro feature is free for everyone, and anyone who opens the app before then keeps Pro for good.</p>
         </div>
 
         <div class="faq-item">
@@ -610,6 +624,11 @@
         <div class="faq-item">
           <h3>Can Shifty Habits track my sleep around my shifts?</h3>
           <p>Yes, with sleep &amp; phone tracking (free, Android 9 and later, off until you turn it on). It estimates when you slept from when your phone went down and came back up, counts each sleep towards the shift-day you wake into, and shows it against the sleep you planned for that shift type — so you can see, for example, how much less you sleep before nights. It also counts screen time and time on your phone inside your planned sleep. It's an estimate, so you can correct any night. It needs Android's Usage access, which only shows the app when your screen turns on and off and when you unlock; everything stays on your phone. Free shows the last 30 days; Pro keeps the full history, adds sleep by shift type, can lay your sleep or screen time over a habit's graph to show how that habit goes on the days you slept well, and can read sleep from a watch or sleep app through Health Connect.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can Shifty Habits tell me when I'll be most tired on a shift?</h3>
+          <p>Yes, with Body clock (Pro). From your roster, your travel time and your sleep it works out roughly where your body clock is, hour by hour, and predicts when you're likely to feel most tired on the shifts and drives home ahead — and why: a long time awake, your body clock's low point, or a short sleep before. For each run of shifts it compares keeping your routine with moving your body clock earlier or later, and by how much, over the run and the days off after, and turns the best into times to get bright light, to keep it dim, and to go to bed. Tap a shift to see the best sleep before it. It learns from your sleep on days off, and if you type your town it adds sunrise and sunset to the advice; the town stays on your phone. It's an estimate, not a medical device, and everything is worked out on your phone.</p>
         </div>
 
         <div class="faq-item">

@@ -192,7 +192,7 @@ updated, so that document must stay shared. It now just points here.
 (trader status). It names Luke as a sole trader in Tasmania and Tasmanian law,
 and keeps the Australian Consumer Law guarantee wording. Like the privacy
 policy, it describes what the app does (Pro as a one-off Play purchase, the
-launch promotion, backups, Sleep Mode, calendar sync), so update it and its
+launch promotion, backups, Quiet phone, calendar sync), so update it and its
 "Last updated" date when any of that changes.
 
 ## Light mode: there isn't one
